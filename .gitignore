@@ -1,0 +1,10 @@
+# Gatsby
+.cache/
+public/
+node_modules/
+
+# Misc
+.DS_Store
+*.log
+.env
+.env.*

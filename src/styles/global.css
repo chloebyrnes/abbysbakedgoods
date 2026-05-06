@@ -1,0 +1,30 @@
+/* ── Abby's Baked Goods Global Styles ── */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Nunito+Sans:wght@300;400&display=swap');
+
+:root {
+  --blush:    #edc9c2;
+  --green:    #819681;
+  --mocha:    #8a7060;
+  --mocha-lt: #b8a898;
+  --cream:    #fdf6f0;
+  --text:     #3d3028;
+  --white:    #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--blush);
+  color: var(--text);
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+}
